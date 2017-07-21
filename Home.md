@@ -1,1 +1,1 @@
-Welcome to the UI wiki!
+Pour l'installation voir le wiki [[Installation]]
